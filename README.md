@@ -1,23 +1,30 @@
-# Hi, I'm kiruthika 👋
+Hi, I'm kiruthika 👋
 
-### MCA Student | Aspiring Data Analyst
+MCA Student | Aspiring Data Analyst
 
 Welcome to my GitHub profile!
 
-## About Me
+About Me
+
 - 🎓 Master of Computer Applications (MCA) Student
 - 💻 Interested in Software Development and Data Analytics
 - 🌱 Currently learning and improving my technical skills
 - 🎯 Looking forward to learning new technologies
 
-## Technical Skills
+Technical Skills
+
 - Java
 - MySQL
 - HTML
+- CSS
+- JavaScript
+- React (Frontend)
 
-## Career Interest
+Career Interest
+
 - Data Analytics
 - Software Development
 
-## GitHub
+GitHub
+
 Thank you for visiting my profile!
